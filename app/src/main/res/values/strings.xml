@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">NonotePad</string>
+    <string name="action_open">Открыть</string>
+    <string name="action_save">Сохранить</string>
+    <string name="action_settings">Настройки</string>
+
+    <!-- Ключи для настроек -->
+    <string name="pref_openmode">pref_openmode</string>
+    <string name="pref_size">pref_size</string>
+    <string name="pref_style">pref_style</string>
+
+    <!-- Массив для стилей шрифта -->
+    <string-array name="text_style">
+        <item>Обычный</item>
+        <item>Полужирный</item>
+        <item>Курсив</item>
+        <item>Полужирный Курсив</item>
+    </string-array>
+
+    <string-array name="font_values">
+        <item>default</item>
+        <item>serif</item>
+        <item>sans</item>
+    </string-array>
+
+    <string name="pref_font_family">pref_font_family</string>
+
+</resources>
